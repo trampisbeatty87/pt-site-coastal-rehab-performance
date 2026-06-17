@@ -1,91 +1,134 @@
 {
   "meta": {
-    "description": "Performance Physical Therapy for active lifestyles in Boston. Fix the root cause of your injury and keep doing what you love.",
-    "domain": "ripplebasecamp.com"
+    "description": "Performance physical therapy for active San Diegans. Fix the root cause of your injury and get back to the water, the trail, and the gym.",
+    "domain": "coastalrehab.com"
   },
   "brand": {
-    "name": "Ripple",
-    "logoText": "RIPPLE",
-    "city": "Boston",
-    "phone": "(617) 275-6022",
-    "email": "contact@ripplebasecamp.com",
-    "primaryCta": "Book your FREE 15-Minute Phone Consultation",
+    "name": "Coastal Rehab & Performance",
+    "logoText": "COASTAL",
+    "city": "San Diego",
+    "phone": "(619) 555-0173",
+    "email": "hello@coastalrehab.com",
+    "primaryCta": "Book your FREE 15-Minute Phone Consult",
     "headerCta": "Book Your 15-Minute Phone Call",
     "primaryCtaUrl": "book.html",
     "colors": {
-      "primary": "#FF5A6E",
-      "primaryDark": "#E0455A",
-      "ink": "#16181D",
-      "muted": "#5B6470",
+      "primary": "#0E7C86",
+      "primaryDark": "#0A5F67",
+      "ink": "#15201F",
+      "muted": "#566460",
       "bg": "#FFFFFF",
-      "soft": "#FFF4F5",
-      "line": "#ECEDEF"
+      "soft": "#EFF7F7",
+      "line": "#E6EBEA"
     }
   },
   "nav": [
-    { "label": "Home", "url": "index.html" },
-    { "label": "Physical Therapy", "url": "physical-therapy.html" },
-    { "label": "Locations", "url": "locations.html" },
-    { "label": "Contact Us", "url": "contact.html" },
-    { "label": "About Us", "url": "about.html" },
-    { "label": "Blog", "url": "blog.html" },
-    { "label": "Careers", "url": "careers.html" }
+    {
+      "label": "Home",
+      "url": "index.html"
+    },
+    {
+      "label": "Physical Therapy",
+      "url": "physical-therapy.html"
+    },
+    {
+      "label": "Locations",
+      "url": "locations.html"
+    },
+    {
+      "label": "Contact Us",
+      "url": "contact.html"
+    },
+    {
+      "label": "About Us",
+      "url": "about.html"
+    },
+    {
+      "label": "Blog",
+      "url": "blog.html"
+    },
+    {
+      "label": "Careers",
+      "url": "careers.html"
+    }
   ],
   "footer": {
     "locations": [
-      "661 Boylston Street, FL2, Boston, MA",
-      "540 Tremont Street, Unit 9, Boston, MA",
-      "17 Station Street, Suite 100, Brookline, MA"
+      "1234 Garnet Ave, San Diego, CA"
     ],
     "hours": [
-      "Monday–Friday: 6:30am–8:00pm",
+      "Monday–Friday: 7:00am–6:00pm",
       "Saturday–Sunday: By Appointment Only"
     ],
     "links": [
-      { "label": "Physical Therapy", "url": "physical-therapy.html" },
-      { "label": "About Us", "url": "about.html" },
-      { "label": "Careers", "url": "careers.html" },
-      { "label": "Book a Call", "url": "book.html" }
+      {
+        "label": "Physical Therapy",
+        "url": "physical-therapy.html"
+      },
+      {
+        "label": "About Us",
+        "url": "about.html"
+      },
+      {
+        "label": "Careers",
+        "url": "careers.html"
+      },
+      {
+        "label": "Book a Call",
+        "url": "book.html"
+      }
     ]
   },
   "pages": {
     "index": {
-      "title": "Ripple — Performance Physical Therapy in Boston",
-      "description": "Performance Physical Therapy for active lifestyles in Boston. Keep doing what you love, no matter how hard you push it.",
+      "title": "Coastal Rehab & Performance — Physical Therapy in San Diego",
+      "description": "Performance physical therapy for active San Diegans. Get back to the water, the trail, and the gym — no matter how hard you push it.",
       "blocks": [
         {
           "type": "hero",
-          "eyebrow": "Performance Physical Therapy for Active Lifestyles in Boston",
-          "headline": "Keep doing what you love, no matter how hard you push it",
-          "subhead": "We fix the root cause of your injury so you can get back to the active lifestyle that makes you you.",
-          "cta": "Book your FREE 15-Minute Phone Consultation",
+          "eyebrow": "Performance Physical Therapy for Active San Diegans",
+          "headline": "Get back to the water, the trail, and the gym",
+          "subhead": "We fix the root cause of your injury so you can keep doing the things that make San Diego feel like home.",
+          "cta": "Book your FREE 15-Minute Phone Consult",
           "image": "assets/hero.jpg"
         },
         {
           "type": "text",
-          "headline": "Injuries strip you of your identity",
-          "body": "When pain keeps you from the things you love — running, lifting, climbing, playing with your kids — it takes more than your mobility. It takes a piece of who you are. Generic stretches and band-aid fixes won't get it back.",
-          "cta": "Schedule a FREE consultation"
+          "headline": "An injury takes more than your mobility",
+          "body": "When a bad shoulder keeps you out of the lineup, or knee pain pulls you off the trail, it doesn't just sideline your body — it sidelines the life you love. Generic stretches and rest-and-see won't get you back out there.",
+          "cta": "Schedule a FREE consult"
         },
         {
           "type": "empathy",
           "headline": "We care about your injuries as much as you do",
-          "tagline": "We push it too, and we know how hard it is when you can't."
+          "tagline": "We surf, run, and lift too — we know how it feels when you can't."
         },
         {
           "type": "steps",
           "headline": "Getting back is simple",
           "steps": [
-            { "title": "Book a FREE phone consultation", "body": "Hop on a quick 15-minute call so we can understand your goals, your injury, and whether we're the right fit.", "image": "assets/step-1.jpg" },
-            { "title": "Determine who your guide is", "body": "We match you with the therapist who specializes in exactly what you need and build a plan around your life.", "image": "assets/step-2.jpg" },
-            { "title": "Get back & better to your active lifestyle", "body": "Execute the plan with a coach in your corner, and return stronger than before — without fear of re-injury.", "image": "assets/step-3.jpg" }
+            {
+              "title": "Book a FREE phone consult",
+              "body": "Hop on a quick 15-minute call so we can understand your goals, your injury, and whether we're the right fit.",
+              "image": "assets/step-1.jpg"
+            },
+            {
+              "title": "Meet your therapist",
+              "body": "We match you with the clinician who specializes in exactly what you need and build a plan around your life.",
+              "image": "assets/step-2.jpg"
+            },
+            {
+              "title": "Get back & better",
+              "body": "Execute the plan with a coach in your corner and return stronger than before — without fear of re-injury.",
+              "image": "assets/step-3.jpg"
+            }
           ]
         },
         {
           "type": "split",
-          "headline": "You lose a piece of yourself when you give up your active lifestyle",
-          "body": "Performance Physical Therapy doesn't just dull the pain — it eliminates it at the source, so you can keep pushing without holding back.",
-          "cta": "Book Your FREE Phone Consultation",
+          "headline": "You lose a piece of yourself when you sit on the beach instead of in the water",
+          "body": "Performance physical therapy doesn't just quiet the pain — it eliminates it at the source, so you can paddle out, log the miles, and hit the gym without holding back.",
+          "cta": "Book Your FREE Phone Consult",
           "image": "assets/lifestyle.jpg"
         },
         {
@@ -93,44 +136,68 @@
           "headline": "How we do it",
           "soft": true,
           "items": [
-            { "title": "Performance Physical Therapy", "body": "We don't just put a band-aid on your injury — we fix the root cause. 60-minute one-on-one sessions combining manual therapy, dry needling, and strength work.", "linkText": "Solve Your Pain", "linkUrl": "physical-therapy.html" },
-            { "title": "Latest Technology", "body": "Force dynamometry, run analysis, blood flow restriction, and golf swing assessments — data-driven care that finds what's really going on.", "linkText": "Learn More About Us", "linkUrl": "about.html" },
-            { "title": "Ripple Virtual", "body": "Personalized Zoom sessions, online coaching, and a mobile app — expert care wherever you are, on your schedule.", "linkText": "Find Out More", "linkUrl": "contact.html" }
+            {
+              "title": "Performance Physical Therapy",
+              "body": "We don't slap a band-aid on your injury — we fix what's actually driving it. Every session is 60 minutes, one-on-one, blending hands-on work, dry needling, and real strength training.",
+              "linkText": "Solve Your Pain",
+              "linkUrl": "physical-therapy.html"
+            },
+            {
+              "title": "Movement Screens",
+              "body": "We assess how your whole body moves — not just where it hurts — so we find the root cause instead of chasing symptoms.",
+              "linkText": "Learn More About Us",
+              "linkUrl": "about.html"
+            },
+            {
+              "title": "Return to Sport",
+              "body": "Whether it's surfing, running, or CrossFit, we don't stop at pain-free. We rebuild you to perform under load and stay in the game.",
+              "linkText": "Find Out More",
+              "linkUrl": "contact.html"
+            }
           ]
         },
         {
           "type": "checklist",
-          "headline": "We've helped hundreds of Boston residents get back to what they love",
-          "body": "It starts with a free consultation and a customized plan. From there, you execute with us in your corner — follow-up emails after every session, weekly exercises delivered through our app, and 24/7 access to your clinician.",
+          "headline": "We've helped San Diegans get back to what they love",
+          "body": "It starts with a free consult and a plan built around your goals. From there, you execute with us in your corner — clear homework, progress you can measure, and a clinician who's reachable when you need them.",
           "items": [
             "Move pain-free again",
             "Perform better than before your injury",
             "Train with confidence, not caution",
-            "Never fear re-injury holding you back"
+            "Never let fear of re-injury hold you back"
           ]
         },
         {
           "type": "ctaBand",
           "headline": "See what we're all about",
-          "body": "A space built for performance and a team that treats your goals like their own. Let's find out if we're the right fit.",
+          "body": "A clinic built for active people and a team that treats your goals like their own. Let's find out if we're the right fit.",
           "cta": "Book Your Free Phone Consult"
         },
         {
           "type": "testimonials",
           "headline": "Don't take our word for it",
           "items": [
-            { "name": "Julian R.", "rating": 5, "quote": "Jules gave me personalized care and tailored exercises that finally fixed my low back pain. I'm back to lifting with zero hesitation." },
-            { "name": "Ryan L.", "rating": 5, "quote": "An eight-year climbing injury — gone. They found the root cause and trained my whole body, not just the sore spot." },
-            { "name": "Eric W.", "rating": 5, "quote": "Casey relieved years of muscle pain in a matter of months. I wish I'd come here sooner." },
-            { "name": "David J.", "rating": 5, "quote": "Dan delivered more progress in 2 months than every provider I'd seen combined." },
-            { "name": "Jayna L.", "rating": 5, "quote": "Recovered from runner's knee and IT band tendinitis in 2.5 weeks — just in time for my marathon." },
-            { "name": "LJ K.", "rating": 5, "quote": "Chris adapted with me through changing diagnoses and never missed a beat. Truly customized care." }
+            {
+              "name": "Client name",
+              "rating": 5,
+              "quote": "Add a real client review here."
+            },
+            {
+              "name": "Client name",
+              "rating": 5,
+              "quote": "Add a real client review here."
+            },
+            {
+              "name": "Client name",
+              "rating": 5,
+              "quote": "Add a real client review here."
+            }
           ]
         },
         {
           "type": "leadMagnet",
-          "headline": "Got tight hips?",
-          "body": "Most advice tells you to stretch more. We'll show you the customized approach that actually loosens tight hips for good — free guide, no strings.",
+          "headline": "Surfer's shoulder slowing you down?",
+          "body": "Most advice tells you to rest and stretch. We'll show you the reset that actually rebuilds a stable, paddle-ready shoulder — free guide, no strings.",
           "cta": "Download the Free Guide",
           "image": "assets/lead-magnet.jpg",
           "soft": true
@@ -138,56 +205,86 @@
       ]
     },
     "physical-therapy": {
-      "title": "Physical Therapy — Ripple",
-      "description": "Performance Physical Therapy in Boston: 60-minute one-on-one sessions that fix the root cause of your pain.",
+      "title": "Physical Therapy — Coastal Rehab & Performance",
+      "description": "Performance physical therapy in San Diego: 60-minute one-on-one sessions that fix the root cause of your pain.",
       "blocks": [
         {
           "type": "pageHeader",
           "eyebrow": "Performance Physical Therapy",
           "headline": "We fix the root cause — not just the symptom",
-          "subhead": "Every session is 60 minutes, one-on-one with your therapist. No double-booking, no passing you to an aide.",
+          "subhead": "Every session is 60 minutes, one-on-one with your therapist. No double-booking, no handing you off to an aide.",
           "image": "assets/pt-header.jpg"
         },
         {
           "type": "text",
-          "headline": "What makes Performance PT different",
+          "headline": "What makes performance PT different",
           "body": [
             "Most clinics treat the spot that hurts and send you on your way. We look at how your whole body moves, find why the pain started, and build the strength and mechanics that keep it from coming back.",
-            "That means more time with you, better assessments, and a plan built around the life you actually want to live."
+            "That means more time with you, sharper assessments, and a plan built around the life you actually want to live — in the water, on the trail, and in the gym."
           ]
         },
         {
           "type": "cards",
-          "headline": "Inside a Ripple session",
+          "headline": "Inside a Coastal session",
           "soft": true,
           "items": [
-            { "title": "Hands-on manual therapy", "body": "Targeted soft-tissue and joint work to restore mobility and calm down painful tissue fast." },
-            { "title": "Dry needling", "body": "Precise relief for stubborn muscular pain and trigger points that won't let go." },
-            { "title": "Strength & performance", "body": "Real gym-based work that rebuilds capacity so your fix holds under load." },
-            { "title": "Force dynamometry", "body": "Objective strength testing so we measure progress instead of guessing at it." },
-            { "title": "Running & gait analysis", "body": "Slow-motion video and metrics to find the mechanics behind your injury." },
-            { "title": "Blood flow restriction", "body": "Build strength with lighter loads when you're early in recovery or rehabbing." }
+            {
+              "title": "Hands-on manual therapy",
+              "body": "Targeted soft-tissue and joint work to restore mobility and calm down painful tissue fast."
+            },
+            {
+              "title": "Dry needling",
+              "body": "Precise relief for stubborn muscular pain and trigger points that won't let go."
+            },
+            {
+              "title": "Strength programming",
+              "body": "Real gym-based work that rebuilds capacity so your fix holds under load."
+            },
+            {
+              "title": "Movement screens",
+              "body": "A full-body look at how you move so we treat the cause, not just the symptom."
+            },
+            {
+              "title": "Running & gait analysis",
+              "body": "Slow-motion video and metrics to find the mechanics behind your injury."
+            },
+            {
+              "title": "Return-to-sport testing",
+              "body": "Objective benchmarks so you know you're truly ready to paddle out or toe the line."
+            }
           ]
         },
         {
           "type": "steps",
           "headline": "What to expect",
           "steps": [
-            { "title": "Assess", "body": "A full-body evaluation to find the true source of your pain — not just where you feel it.", "image": "assets/step-1.jpg" },
-            { "title": "Treat", "body": "Hands-on care plus a personalized plan you can actually fit into your week.", "image": "assets/step-2.jpg" },
-            { "title": "Build", "body": "Progressive strength work so you come back more durable than you were before.", "image": "assets/step-3.jpg" }
+            {
+              "title": "Assess",
+              "body": "A full-body evaluation to find the true source of your pain — not just where you feel it.",
+              "image": "assets/step-1.jpg"
+            },
+            {
+              "title": "Treat",
+              "body": "Hands-on care plus a personalized plan you can actually fit into your week.",
+              "image": "assets/step-2.jpg"
+            },
+            {
+              "title": "Build",
+              "body": "Progressive strength work so you come back more durable than you were before.",
+              "image": "assets/step-3.jpg"
+            }
           ]
         },
         {
           "type": "checklist",
           "headline": "Conditions we treat every day",
-          "body": "If pain is keeping you from the activities you love, there's a good chance we can help. A few of the most common reasons people come to Ripple:",
+          "body": "If pain is keeping you from the activities you love, there's a good chance we can help. A few of the most common reasons people come to Coastal:",
           "items": [
-            "Low back & neck pain",
+            "Surfing & shoulder injuries",
             "Running injuries (runner's knee, IT band, shin splints)",
-            "Shoulder pain & rotator cuff issues",
-            "Climbing & overuse injuries",
-            "Post-surgical rehab",
+            "Post-op ACL rehab",
+            "CrossFit & overuse injuries",
+            "Low back & neck pain",
             "Knee, hip & ankle pain"
           ]
         },
@@ -200,48 +297,55 @@
       ]
     },
     "locations": {
-      "title": "Locations — Ripple",
-      "description": "Find a Ripple Physical Therapy location in Boston and Brookline.",
+      "title": "Locations — Coastal Rehab & Performance",
+      "description": "Find Coastal Rehab & Performance in Pacific Beach, San Diego.",
       "blocks": [
         {
           "type": "pageHeader",
           "eyebrow": "Locations",
-          "headline": "Three locations across Greater Boston",
+          "headline": "Right in the heart of Pacific Beach",
           "subhead": "Performance physical therapy close to where you live, work, and train."
         },
         {
           "type": "locations",
           "items": [
-            { "name": "Back Bay", "address": "661 Boylston Street, FL2, Boston, MA", "hours": ["Mon–Fri: 6:30am–8:00pm", "Sat–Sun: By appointment"], "phone": "(617) 275-6022", "mapUrl": "https://maps.google.com/?q=661+Boylston+Street+Boston+MA" },
-            { "name": "South End", "address": "540 Tremont Street, Unit 9, Boston, MA", "hours": ["Mon–Fri: 6:30am–8:00pm", "Sat–Sun: By appointment"], "phone": "(617) 275-6022", "mapUrl": "https://maps.google.com/?q=540+Tremont+Street+Boston+MA" },
-            { "name": "Brookline", "address": "17 Station Street, Suite 100, Brookline, MA", "hours": ["Mon–Fri: 6:30am–8:00pm", "Sat–Sun: By appointment"], "phone": "(617) 275-6022", "mapUrl": "https://maps.google.com/?q=17+Station+Street+Brookline+MA" }
+            {
+              "name": "Pacific Beach",
+              "address": "1234 Garnet Ave, San Diego, CA",
+              "hours": [
+                "Mon–Fri: 7:00am–6:00pm",
+                "Sat–Sun: By appointment"
+              ],
+              "phone": "(619) 555-0173",
+              "mapUrl": "https://maps.google.com/?q=1234+Garnet+Ave+San+Diego+CA"
+            }
           ]
         },
         {
           "type": "ctaBand",
           "headline": "Ready to get started?",
-          "body": "Book a free call and we'll match you with the right therapist at the location nearest you.",
+          "body": "Book a free call and we'll match you with the right therapist for your goals.",
           "cta": "Book Your Free Phone Consult"
         }
       ]
     },
     "about": {
-      "title": "About Us — Ripple",
-      "description": "Meet the Ripple team — performance physical therapists who push it too.",
+      "title": "About Us — Coastal Rehab & Performance",
+      "description": "Meet the Coastal Rehab & Performance team — physical therapists who surf, run, and lift too.",
       "blocks": [
         {
           "type": "pageHeader",
           "eyebrow": "About Us",
           "headline": "We push it too",
-          "subhead": "We're athletes, lifters, runners, and climbers first — and we know exactly how it feels when an injury takes that away.",
+          "subhead": "We're surfers, runners, and lifters first — and we know exactly how it feels when an injury takes that away.",
           "image": "assets/about-header.jpg"
         },
         {
           "type": "split",
           "headline": "Our story",
           "body": [
-            "Ripple started with a simple frustration: traditional physical therapy wasn't built for people who push their bodies. Fifteen-minute visits, hot packs, and a sheet of generic exercises don't cut it when your goal is a marathon, a max lift, or a hard climb.",
-            "So we built something different — a clinic where every session is an hour, one-on-one, focused on getting you back to performing, not just pain-free on paper."
+            "Coastal Rehab & Performance started with a simple frustration: traditional physical therapy wasn't built for people who push their bodies. Fifteen-minute visits, hot packs, and a sheet of generic exercises don't cut it when your goal is the next swell, a personal best, or a clean lift.",
+            "So we built something different — a San Diego clinic where every session is a full hour, one-on-one, focused on getting you back to performing, not just pain-free on paper."
           ],
           "image": "assets/lifestyle.jpg",
           "cta": "Book a Free Call"
@@ -251,9 +355,18 @@
           "headline": "What we believe",
           "soft": true,
           "items": [
-            { "title": "Root cause, always", "body": "We never settle for masking symptoms. We find why it started and fix it for good." },
-            { "title": "Performance, not just recovery", "body": "Our goal isn't to get you to zero pain — it's to get you better than before." },
-            { "title": "You're an athlete", "body": "However you move, we treat you like the athlete you are and train you like one." }
+            {
+              "title": "Root cause, always",
+              "body": "We never settle for masking symptoms. We find why it started and fix it for good."
+            },
+            {
+              "title": "Performance, not just recovery",
+              "body": "Our goal isn't to get you to zero pain — it's to get you better than before."
+            },
+            {
+              "title": "You're an athlete",
+              "body": "However you move, we treat you like the athlete you are and train you like one."
+            }
           ]
         },
         {
@@ -261,10 +374,22 @@
           "headline": "Meet the team",
           "columns": 3,
           "items": [
-            { "title": "Casey", "body": "Founder & Performance PT. Leads every new client's first consultation." },
-            { "title": "Jules", "body": "Specializes in low back and persistent pain with a personalized approach." },
-            { "title": "Chris", "body": "Adapts care across changing diagnoses to keep you moving forward." },
-            { "title": "Dan", "body": "Known for fast, measurable progress where others have stalled." }
+            {
+              "title": "Your Lead PT",
+              "body": "Founder & performance PT. Leads every new client's first consultation."
+            },
+            {
+              "title": "Surf & Shoulder Specialist",
+              "body": "Focuses on getting surfers back in the lineup with durable, paddle-ready shoulders."
+            },
+            {
+              "title": "Run & Return-to-Sport",
+              "body": "Helps runners and field athletes rebuild mechanics and confidence to compete again."
+            },
+            {
+              "title": "Strength Coach",
+              "body": "Bridges rehab and the gym so your fix holds up under real load."
+            }
           ]
         },
         {
@@ -276,8 +401,8 @@
       ]
     },
     "contact": {
-      "title": "Contact Us — Ripple",
-      "description": "Get in touch with Ripple Physical Therapy in Boston.",
+      "title": "Contact Us — Coastal Rehab & Performance",
+      "description": "Get in touch with Coastal Rehab & Performance in San Diego.",
       "blocks": [
         {
           "type": "pageHeader",
@@ -290,24 +415,48 @@
           "formName": "contact",
           "submitText": "Send message",
           "fields": [
-            { "name": "name", "label": "Name", "type": "text", "required": true },
-            { "name": "email", "label": "Email", "type": "email", "required": true },
-            { "name": "phone", "label": "Phone", "type": "tel" },
-            { "name": "location", "label": "Preferred location", "type": "text" },
-            { "name": "message", "label": "How can we help?", "type": "textarea", "required": true, "full": true }
+            {
+              "name": "name",
+              "label": "Name",
+              "type": "text",
+              "required": true
+            },
+            {
+              "name": "email",
+              "label": "Email",
+              "type": "email",
+              "required": true
+            },
+            {
+              "name": "phone",
+              "label": "Phone",
+              "type": "tel"
+            },
+            {
+              "name": "sport",
+              "label": "Your main activity (surf, run, lift...)",
+              "type": "text"
+            },
+            {
+              "name": "message",
+              "label": "How can we help?",
+              "type": "textarea",
+              "required": true,
+              "full": true
+            }
           ]
         },
         {
           "type": "ctaBand",
           "headline": "Prefer to talk it through?",
-          "body": "Book a free 15-minute phone consultation and we'll answer everything live.",
+          "body": "Book a free 15-minute phone consult and we'll answer everything live.",
           "cta": "Book Your Free Phone Consult"
         }
       ]
     },
     "careers": {
-      "title": "Careers — Ripple",
-      "description": "Join the Ripple team — performance physical therapy careers in Boston.",
+      "title": "Careers — Coastal Rehab & Performance",
+      "description": "Join the Coastal Rehab & Performance team — physical therapy careers in San Diego.",
       "blocks": [
         {
           "type": "pageHeader",
@@ -320,17 +469,41 @@
           "headline": "Why clinicians love working here",
           "soft": true,
           "items": [
-            { "title": "Real time with patients", "body": "Every session is 60 minutes, one-on-one. No double-booking, no burnout treadmill." },
-            { "title": "Grow your craft", "body": "Mentorship, con-ed support, and a team that geeks out on getting better." },
-            { "title": "Work with athletes", "body": "Treat motivated, active people who do their homework and chase real goals." }
+            {
+              "title": "Real time with patients",
+              "body": "Every session is 60 minutes, one-on-one. No double-booking, no burnout treadmill."
+            },
+            {
+              "title": "Grow your craft",
+              "body": "Mentorship, con-ed support, and a team that geeks out on getting better."
+            },
+            {
+              "title": "Work with athletes",
+              "body": "Treat motivated, active San Diegans who do their homework and chase real goals."
+            }
           ]
         },
         {
           "type": "jobs",
           "headline": "Open roles",
+          "intro": "We're always looking for great people who push it too.",
           "items": [
-            { "title": "Doctor of Physical Therapy", "type": "Full-time", "location": "Boston, MA", "body": "Lead one-on-one performance PT sessions and help build customized plans for active clients.", "applyText": "Apply now", "applyUrl": "contact.html" },
-            { "title": "Front Desk / Patient Experience", "type": "Full-time", "location": "Boston, MA", "body": "Be the welcoming first face of Ripple and keep the clinic running smoothly.", "applyText": "Apply now", "applyUrl": "contact.html" }
+            {
+              "title": "Doctor of Physical Therapy",
+              "type": "Full-time",
+              "location": "San Diego, CA",
+              "body": "Lead one-on-one performance PT sessions and build customized plans for active clients.",
+              "applyText": "Apply now",
+              "applyUrl": "contact.html"
+            },
+            {
+              "title": "Front Desk / Patient Experience",
+              "type": "Full-time",
+              "location": "San Diego, CA",
+              "body": "Be the welcoming first face of Coastal and keep the clinic running smoothly.",
+              "applyText": "Apply now",
+              "applyUrl": "contact.html"
+            }
           ]
         },
         {
@@ -343,14 +516,14 @@
       ]
     },
     "book": {
-      "title": "Book a Call — Ripple",
-      "description": "Book your free 15-minute phone consultation with Ripple Physical Therapy.",
+      "title": "Book a Call — Coastal Rehab & Performance",
+      "description": "Book your free 15-minute phone consult with Coastal Rehab & Performance in San Diego.",
       "blocks": [
         {
           "type": "pageHeader",
           "eyebrow": "Book a Call",
-          "headline": "Book your FREE 15-minute phone consultation",
-          "subhead": "Pick a time that works for you. We'll talk through your goals, your injury, and whether Ripple is the right fit — no pressure."
+          "headline": "Book your FREE 15-minute phone consult",
+          "subhead": "Pick a time that works for you. We'll talk through your goals, your injury, and whether Coastal is the right fit — no pressure."
         },
         {
           "type": "embed",
@@ -369,8 +542,8 @@
       ]
     },
     "blog": {
-      "title": "Blog — Ripple",
-      "description": "Tips, guides, and stories from the Ripple Physical Therapy team.",
+      "title": "Blog — Coastal Rehab & Performance",
+      "description": "Tips, guides, and stories from the Coastal Rehab & Performance team in San Diego.",
       "blocks": [
         {
           "type": "pageHeader",
@@ -378,34 +551,48 @@
           "headline": "Move better, live better",
           "subhead": "Practical guidance from our team on training, recovery, and staying in the game."
         },
-        { "type": "blogIndex" }
+        {
+          "type": "blogIndex"
+        }
       ]
     }
   },
   "blog": {
     "posts": [
       {
-        "slug": "fix-tight-hips",
-        "title": "Why stretching isn't fixing your tight hips",
+        "slug": "surfers-shoulder-reset",
+        "title": "Why your surfer's shoulder keeps flaring up",
         "date": "June 2026",
-        "excerpt": "If you've been stretching for months with no change, the problem probably isn't flexibility. Here's what actually works.",
+        "excerpt": "If your shoulder aches after every session, the fix probably isn't more rest. Here's what actually keeps you paddling.",
         "cover": "assets/lead-magnet.jpg",
         "body": [
-          "If your hips feel tight no matter how much you stretch, you're not alone — and you're probably chasing the wrong fix.",
-          "Tightness is often your body's way of protecting a joint that doesn't feel stable or strong through its full range. Stretch all you want; if the underlying strength and control aren't there, the tightness comes right back.",
-          "The real fix is usually a mix of mobility work in the positions you actually use, plus strength built through that new range so your body trusts it. That's exactly the kind of plan we build in a Performance PT session."
+          "If your shoulder nags you after every surf and rest only buys a week of relief, you're chasing the wrong fix.",
+          "Paddling demands a shoulder that's both mobile and stable through a huge range of motion. When the strength and control aren't there, the joint compensates — and that's when the aches, clicks, and pinches show up.",
+          "The real fix is targeted mobility in the positions you actually paddle in, plus strength built through that range so your shoulder trusts the load. That's exactly the kind of plan we build in a performance PT session."
         ]
       },
       {
         "slug": "runners-knee-comeback",
         "title": "Coming back from runner's knee without losing your season",
         "date": "May 2026",
-        "excerpt": "Runner's knee doesn't have to mean months off. Here's how we get runners back on the road — smartly.",
+        "excerpt": "Runner's knee doesn't have to mean months off. Here's how we get San Diego runners back on the trail — smartly.",
         "cover": "assets/step-1.jpg",
         "body": [
           "Runner's knee is one of the most common reasons runners come to see us — and one of the most fixable.",
           "The key is to address the mechanics driving the pain rather than just resting until it quiets down. Rest alone tends to set you up for the same problem the moment mileage climbs again.",
           "With the right load management, hip and quad strength work, and small gait tweaks, most runners are back to training in weeks, not months."
+        ]
+      },
+      {
+        "slug": "acl-return-to-sport",
+        "title": "ACL rehab: when are you actually ready to return to sport?",
+        "date": "April 2026",
+        "excerpt": "Cleared for activity isn't the same as ready to compete. Here's how we know you're truly back.",
+        "cover": "assets/step-3.jpg",
+        "body": [
+          "Most ACL setbacks happen because athletes return to sport before their knee is ready to handle it — not because they didn't work hard.",
+          "Walking pain-free and a green light from the surgeon are milestones, but they don't tell you whether your knee can cut, land, and decelerate under fatigue. That takes objective testing.",
+          "We use strength benchmarks, hop testing, and movement screens to make sure both legs are truly even before you get back on the field or in the water. The goal isn't just back — it's back and bulletproof."
         ]
       }
     ]
